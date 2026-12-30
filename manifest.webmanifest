@@ -1,0 +1,11 @@
+{
+  "name": "Indian Market Trading Handbook",
+  "short_name": "TradeBook",
+  "description": "Offline-ready supply and demand trading reference for NSE indices and stocks.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#071426",
+  "theme_color": "#071426",
+  "icons": [{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}
