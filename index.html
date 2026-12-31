@@ -50,7 +50,7 @@ function renderStrategies(filter=''){let host=document.getElementById('strategyL
 function filterStrategies(){renderStrategies(document.getElementById('strategySearch').value)}renderStrategies();
 const INSTRUMENT_PROFILES={
  'XAUUSD':{currency:'USD',multiplier:100,minVolume:0.01,lot:0.001,tickSize:0.01,tickValue:1,source:'XM MT5 Ultra Low Standard details supplied by user'},
- 'EURUSD':{currency:'USD',multiplier:100000,minVolume:0.01,lot:0.001,tickSize:null,tickValue:null,source:'XM MT5 specification supplied by user; tick details not captured'},
+ 'EURUSD':{currency:'USD',multiplier:100000,minVolume:0.01,lot:0.001,tickSize:0.00001,tickValue:1,source:'XM MT5 specification supplied by user; tick size 0.00001 and tick value USD 1 per lot derived from the 100,000-unit contract'},
  'USDJPY':{currency:'JPY',multiplier:100000,minVolume:0.01,lot:0.001,tickSize:null,tickValue:null,source:'XM MT5 specification supplied by user; tick details not captured'},
  'BTCUSD':{currency:'USD',multiplier:1,minVolume:0.01,lot:0.01,tickSize:0.01,tickValue:0.01,source:'XM MT5 specification supplied by user'},
  'ETHUSD':{currency:'USD',multiplier:1,minVolume:0.02,lot:0.01,tickSize:0.01,tickValue:0.01,source:'XM MT5 specification supplied by user'},
